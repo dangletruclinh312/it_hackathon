@@ -1,6 +1,10 @@
 # Python
 __pycache__/
 *.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
 
 # Rust build output (~235 MB)
 sparrow/target/
@@ -11,7 +15,19 @@ out_baseline/
 out_multiseed/
 out*.json
 out*.svg
+# sparrow run by hand from the repo root writes here
+/output/
+# per-instance run logs (solve.py --seed-log, batch.py --seeds)
+seed_results_*.csv
 
 # Editor
 .vscode/
 .idea/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json
