@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Rust build output (~235 MB)
+sparrow/target/
+
+# Generated solver outputs
+out/
+out_baseline/
+out_multiseed/
+out*.json
+out*.svg
+
+# Editor
+.vscode/
+.idea/

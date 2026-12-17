@@ -1,0 +1,9 @@
+file,k,seed,status,time_s,width,height,placed_count,expected_count,geometry_valid,error,selected_for_k
+set_000000.json,1,1,ok,22.55,239.812,1498.813,12,12,True,,True
+set_000000.json,2,1,ok,22.55,405.924,1498.852,24,24,True,,True
+set_000000.json,3,1,ok,22.084,605.562,1498.962,36,36,True,,True
+set_000000.json,4,1,ok,22.292,803.72,1498.797,48,48,True,,True
+set_000000.json,5,1,ok,22.441,1006.14,1498.958,60,60,True,,True
+set_000000.json,6,1,ok,23.141,1208.15,1498.954,72,72,True,,True
+set_000000.json,7,1,ok,22.82,1429.626,1498.916,84,84,True,,True
+set_000000.json,8,1,ok,22.151,1635.834,1498.995,96,96,True,,True
